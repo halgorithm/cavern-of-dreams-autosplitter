@@ -38,7 +38,7 @@ init
 
 start
 {
-    return current.activeScene == "Game";
+    return old.activeScene != "Game" && current.activeScene == "Game";
 }
 
 update
